@@ -2,24 +2,30 @@
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
 ![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C++]()
+![Unreal Engine 5]()
 
 ## 👋 Olá, eu sou o Lucas
 
-🎮 Desenvolvedor de jogos com foco em Unity  
-💻 Desenvolvedor .NET / Blazor  
+🎮 Desenvolvedor de jogos Unity/Unreal Engine 5  
+💻 Desenvolvedor .NET / Blazor / C++ / C#  
 🧪 Analista de Testes (QA)
+
+## Atualmente estou aberto a propostas de emprego nas áreas de QA e desenvolvimento de softwares.
 
 ## 🚀 Sobre mim
 
 - 🎮 +6 anos desenvolvendo jogos com Unity
 - 💻 Experiência com C# e .NET
 - 🧪 Atuo como Analista de Testes Pleno
-- 🌐 Focado em desenvolvimento web com Blazor + EF Core
 
 
 ## 🧩 Projetos
 
-- 🎮 Remakes de jogos clássicos (NES)
+- 🎮 C++ / Raylib / Game Engine.
+- 🎮 Unity Projeto Paradox / Turn-Based-Strategy Game
+- 🎮 Unreal Engine 5 - FP Survival Horror Anomaliae.
+- C# / Blazor - Aplicativo de prevenção e emergências de desastres naturais.
 
 
 ## 📚 Atualmente estudando
